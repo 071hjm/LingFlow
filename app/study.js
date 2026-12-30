@@ -187,12 +187,21 @@ function aheadStatus(){
  if(playWhenReady&&rows[Math.max(0,idx)]?.zh)playWhenReady()
 }
 let aheadTime=0
+// Suppress only immediate, complete repeated ASR sentences too long for the clip.
+// Do not touch short deliberate repetitions, separate turns or imported subtitles.
+function cleanDecodedLine(text,seconds){
+ const line=text.trim().replace(/\s+/g,' ')
+ const doubled=/^(.+?[.!?])(?:\s+\1)+$/i.exec(line)
+ if(!doubled||seconds<=0)return line
+ const count=(doubled[1].match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)||[]).length
+ return count>=5&&line.split(' ').length>seconds*3.3?doubled[1]:line
+}
 function videoSegment(token,start,end,text,who=-1){
  if(token!==aheadToken||!readingAhead||!$('video'))return
  aheadTime=end
  if(text){
   if(rows.length>=3000){videoPrepared(token,false);return}
-  text=text.replace(/([a-zA-Z])(\d)/g,"$1 $2").replace(/(\d)([a-zA-Z]{3,})/g,"$1 $2")
+  text=cleanDecodedLine(text,end-start).replace(/([a-zA-Z])(\d)/g,"$1 $2").replace(/(\d)([a-zA-Z]{3,})/g,"$1 $2")
   const i=rows.length
   rows.push({start,end,en:text,zh:translatedLines.get(text)||'',sp:who>0?String.fromCharCode(64+who):'',groupVersion:who>=0?2:0})
   if(!i)$('.cues').innerHTML=''
