@@ -2,6 +2,8 @@
 
 把一句没听清的英语听懂，再试着自己写出来。
 
+这是 [071hjm](https://github.com/071hjm) 的独立个人学习项目，与其他同名应用或网站无隶属关系。
+
 [下载安卓 APK](https://github.com/071hjm/LingFlow/releases/latest/download/LingFlow-Android-Offline-1.3.1.apk)　·　[下载 Windows 浏览器离线版](https://github.com/071hjm/LingFlow/releases/latest/download/LingFlow-Windows-Offline-1.3.1.zip)　·　[全部下载与校验文件](https://github.com/071hjm/LingFlow/releases/latest)　·　[隐私说明](PRIVACY.md)
 
 ![视频精学界面，左边是水果摊对话和逐词注释，右边是双语时间轴](docs/images/player.jpg)
