@@ -50,7 +50,7 @@ public final class MainActivity extends Activity {
         if(!CaptionService.installed(this)){notice("内置字幕资源不可用，请重新安装完整应用");return;}
         if(!android.provider.Settings.canDrawOverlays(this)){
             try{startActivityForResult(new Intent(android.provider.Settings.ACTION_MANAGE_OVERLAY_PERMISSION,Uri.parse("package:"+getPackageName())),80);}
-            catch(Exception e){notice("请在系统设置中允许 LingFlow 显示悬浮窗");}
+            catch(Exception e){notice("请在系统设置中允许 VocaSail 显示悬浮窗");}
             return;
         }
         if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=0){
@@ -235,7 +235,7 @@ public final class MainActivity extends Activity {
         String[] options={"day","night","clouds","dunes","aurora"};
         if(!Arrays.asList(options).contains(skin))return;
         int id=getResources().getIdentifier("icon_"+skin,"mipmap",getPackageName());
-        setTaskDescription(new ActivityManager.TaskDescription("LingFlow",android.graphics.BitmapFactory.decodeResource(getResources(),id)));
+        setTaskDescription(new ActivityManager.TaskDescription("VocaSail 词帆",android.graphics.BitmapFactory.decodeResource(getResources(),id)));
         android.content.pm.PackageManager pm=getPackageManager();
         ComponentName active=new ComponentName(getPackageName(),"studio.lingflow.mobile."+skin);
         if(files.getString("launcher","aurora").equals(skin))return;

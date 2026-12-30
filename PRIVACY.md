@@ -11,4 +11,4 @@
 | 跨应用字幕 | Android 10+ 主动开启后，需系统播放音频捕获授权、录音权限及悬浮窗权限。使用系统允许的播放音频，不请求麦克风音源，不保存屏幕录像 | 用悬浮窗关闭按钮或系统通知停止，可在系统设置撤销权限 |
 | 朗读 | 所选单词或句子交给系统语音引擎。电脑端仅选本机语音，安卓端要求语音无需网络 | 关闭自动朗读或停用系统语音 |
 
-请只处理有权使用的材料和已获得必要同意的声音，尤其是多人对话、未成年人及私密资料。清除安卓应用数据、卸载或清理对应浏览器本地存储会丢失本机学习记录，操作前请自行保留需要的笔记。GitHub 托管和下载按其[隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)处理。反馈请用 [Issues](https://github.com/071hjm/LingFlow/issues)，不要提交密钥、账号、原始录音或可识别个人的截图。
+请只处理有权使用的材料和已获得必要同意的声音，尤其是多人对话、未成年人及私密资料。清除安卓应用数据、卸载或清理对应浏览器本地存储会丢失本机学习记录，操作前请自行保留需要的笔记。GitHub 托管和下载按其[隐私声明](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)处理。反馈请用 [Issues](https://github.com/071hjm/VocaSail/issues)，不要提交密钥、账号、原始录音或可识别个人的截图。

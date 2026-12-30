@@ -49,7 +49,7 @@ public final class SelectionActivity extends Activity {
         ScrollView sc=new ScrollView(this);sc.addView(card);setContentView(sc);
         getWindow().setLayout(Math.min(dp(500),getResources().getDisplayMetrics().widthPixels-dp(26)),ViewGroup.LayoutParams.WRAP_CONTENT);
         setFinishOnTouchOutside(true);
-        label(card,"LingFlow  ·  划词翻译",15,0xff73e5dc);
+        label(card,"VocaSail  ·  划词翻译",15,0xff73e5dc);
         TextView original=label(card,text,16,0xffbfcede);original.setText(WordColors.paint(this,text));original.setMaxLines(6);original.setEllipsize(android.text.TextUtils.TruncateAt.END);
         result=label(card,"正在查询…",19,Color.WHITE);
         LinearLayout actions=new LinearLayout(this);card.addView(actions,-1,-2);

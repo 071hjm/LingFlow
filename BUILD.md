@@ -7,11 +7,11 @@
 本项目提供公开版的 Java、HTML、CSS、JavaScript、课程和已整理的词库。大型模型、转换后的词形索引、第三方库和签名私钥未提交到 Git。恢复运行资源需要同一版本的公开 APK，以下过程不包含重新训练或转换模型。
 
 1. 准备 Python 3.11+、JDK 17、Android SDK 35、Gradle 8.11.1，并设置 ANDROID_HOME。
-2. 下载 [Android 1.3.1](https://github.com/071hjm/LingFlow/releases/download/v1.3-offline/LingFlow-Android-Offline-1.3.1.apk) 到仓库根目录。
+2. 下载 [Android 1.3.2](https://github.com/071hjm/VocaSail/releases/download/v1.3.2-offline/VocaSail-Android-Offline-1.3.2.apk) 到仓库根目录。
 3. 在仓库根目录执行下面的命令。脚本验证固定的 SHA-256，只从 APK 提取运行资源，从 sherpa-onnx 官方发布页取经过校验的 AAR。首次 Gradle 构建需联网获取依赖。
 
 ```sh
-python prepare.py LingFlow-Android-Offline-1.3.1.apk
+python prepare.py VocaSail-Android-Offline-1.3.2.apk
 gradle -p android assembleDebug
 ```
 

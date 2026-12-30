@@ -1,10 +1,10 @@
-# LingFlow · 离线学英语
+# VocaSail · 词帆
 
 把一句没听清的英语听懂，再试着自己写出来。
 
-这是 [071hjm](https://github.com/071hjm) 的独立个人学习项目，与其他同名应用或网站无隶属关系。
+这是 [071hjm](https://github.com/071hjm) 的独立个人学习项目。安卓和 Windows 浏览器版都可以离线使用。
 
-[下载安卓 APK](https://github.com/071hjm/LingFlow/releases/latest/download/LingFlow-Android-Offline-1.3.1.apk)　·　[下载 Windows 浏览器离线版](https://github.com/071hjm/LingFlow/releases/latest/download/LingFlow-Windows-Offline-1.3.1.zip)　·　[全部下载与校验文件](https://github.com/071hjm/LingFlow/releases/latest)　·　[隐私说明](PRIVACY.md)
+[下载安卓 APK](https://github.com/071hjm/VocaSail/releases/latest/download/VocaSail-Android-Offline-1.3.2.apk)　·　[下载 Windows 浏览器离线版](https://github.com/071hjm/VocaSail/releases/latest/download/VocaSail-Windows-Offline-1.3.2.zip)　·　[全部下载与校验文件](https://github.com/071hjm/VocaSail/releases/latest)　·　[隐私说明](PRIVACY.md)
 
 ![视频精学界面，左边是水果摊对话和逐词注释，右边是双语时间轴](docs/images/player.jpg)
 
@@ -20,7 +20,7 @@
 | 设备 | 打开方式 |
 | --- | --- |
 | Android 手机或平板 | 在 Releases 选择名称含 Android 的 APK，建议 Android 10 以上和较新系统 WebView。核对来源后按系统提示安装。自动识别英语所需文件已经内置，无需另装字幕包。 |
-| Windows | 下载名称含 Windows 的 ZIP，先完整解压，再双击 **打开 LingFlow.html**。推荐新版 Edge 或 Chrome。请保留 app 文件夹。也可以直接使用仓库中的 app/index.html。 |
+| Windows | 下载名称含 Windows 的 ZIP，先完整解压，再双击 **打开 VocaSail.html**。推荐新版 Edge 或 Chrome。请保留 app 文件夹。也可以直接使用仓库中的 app/index.html。 |
 
 无需注册。此版本免费供个人学习使用。两端分别保存进度，暂不跨设备同步。朗读依赖设备上已安装的离线语音。安卓公开版和原内测版包名不同，可以共存，学习记录不互通。
 
@@ -29,7 +29,7 @@
 - **安卓**　在视频库点「导入」选择本机英语视频。优先使用 H.264 视频与 AAC 音轨的 MP4。首次识别需要等待，时间取决于设备性能。英文转写、中文翻译和说话人分组均在本机运行。时间下方的 A、B 只在当前视频内有意义。多人同时说话、音乐、口音或短句可能引起遗漏、重复和误分。
 - **电脑**　在视频库导入浏览器支持的本机视频，打开播放选项，导入同一视频的 UTF-8 编码 SRT 或 VTT 字幕。浏览器重启后需重新选择原文件。电脑公开版支持内置双语课和字幕导入，未附带语音识别引擎或系统级划词工具。
 - **已有字幕**　在本机视频的「⋯ → 导入或替换字幕」选文件。建议每段第一行英文，第二行中文。替换前保留原字幕。
-- **其他应用里的文字**　安卓上选中文字，在系统菜单找「LingFlow 划词翻译」或「翻译」。若应用精简了菜单，点「分享 → LingFlow」。仅收到主动传入的文字。英语短句可离线译成中文，其他方向以词库和例句为限。
+- **其他应用里的文字**　安卓上选中文字，在系统菜单找「VocaSail 划词翻译」或「翻译」。若应用精简了菜单，点「分享 → VocaSail 词帆」。仅收到主动传入的文字。英语短句可离线译成中文，其他方向以词库和例句为限。
 - **其他应用里的声音**　Android 10 以上点视频库字幕图标，阅读权限用途并按需授权。只支持系统和播放应用允许捕获的声音。关掉悬浮窗或从通知停止。请先取得必要授权。
 
 ![点开单词，查看读音、词性、释义与关联](docs/images/word.jpg)
@@ -66,6 +66,6 @@
 - 数据只存本机。换浏览器、移动解压目录、卸载、清理应用或浏览器数据都可能导致进度不可用。无痕模式仍保留收藏及练习草稿。
 - 这是公开离线版，不接入第三方平台搜索、账号登录或云端 AI 服务。请使用有权处理的素材。内容和机器翻译仅供学习参考。
 
-[构建说明](BUILD.md)　·　[第三方许可及使用范围](legal/NOTICE.md)　·　[问题反馈](https://github.com/071hjm/LingFlow/issues)
+[构建说明](BUILD.md)　·　[第三方许可及使用范围](legal/NOTICE.md)　·　[问题反馈](https://github.com/071hjm/VocaSail/issues)
 
 本项目公开可读，原创部分保留权利，未采用通用开源许可证。反馈请提供设备、系统版本和操作步骤，隐去真实姓名、账号及私人学习内容。

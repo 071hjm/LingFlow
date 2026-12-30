@@ -50,7 +50,7 @@ final class VoiceGroups {
             float[] v=embed(app,samples);
             return v==null?0:assign(v,samples.length,complete,seed);
         }catch(RuntimeException|LinkageError e){
-            android.util.Log.w("LingFlowSpeaker",e.getClass().getSimpleName());return 0;
+            android.util.Log.w("VocaSailSpeaker",e.getClass().getSimpleName());return 0;
         }
     }
     private synchronized int assign(float[] v,int length,boolean complete,int seed){

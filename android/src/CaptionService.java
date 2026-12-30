@@ -87,7 +87,7 @@ public final class CaptionService extends Service {
             manager.createNotificationChannel(new NotificationChannel("captions","跨应用字幕",NotificationManager.IMPORTANCE_LOW));
             PendingIntent stop=PendingIntent.getService(this,70,new Intent(this,CaptionService.class).setAction(STOP),PendingIntent.FLAG_IMMUTABLE);
             Notification note=new Notification.Builder(this,"captions").setSmallIcon(R.mipmap.icon).setOngoing(true)
-                .setContentTitle("LingFlow 实时字幕").setContentText("正在识别允许捕获的播放音频，点击停止").setContentIntent(stop)
+                .setContentTitle("VocaSail 实时字幕").setContentText("正在识别允许捕获的播放音频，点击停止").setContentIntent(stop)
                 .addAction(new Notification.Action.Builder(android.R.drawable.ic_delete,"停止",stop).build()).build();
             startForeground(552,note,ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION);
             Intent grant=intent.getParcelableExtra("consent");

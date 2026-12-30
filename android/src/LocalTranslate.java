@@ -72,7 +72,7 @@ final class LocalTranslate {
                             String value=Opus.translate(app,text);
                             main.post(()->{if(n==version)cb.result(value,true);});
                         }catch(Exception|LinkageError e){
-                            android.util.Log.w("LingFlowOpus",e.getClass().getSimpleName());
+                            android.util.Log.w("VocaSailOpus",e.getClass().getSimpleName());
                             main.post(()->{if(n==version)start(text,"en","zh",install,cb,n);});
                         }
                     });

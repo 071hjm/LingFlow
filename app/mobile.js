@@ -129,7 +129,7 @@ $('#veil').onclick=e=>{if(e.target===$('#veil'))closeSheet()}
 let page='video',sub=null,previous=[],autoTimer,full=false,connected=false
 const headerActions=()=>ic('go','bookmark','收藏','saved')+ic('go','gear','设置','settings')
 function toolbar(title='',actions=headerActions()){
- header.innerHTML=(title?ic('back','arrow-left','返回')+'<h1 class="grow clamp">'+h(title)+'</h1>':'<div class="brand"><img alt="" src="logo-'+S.skin+'.svg">LingFlow</div><span class="push"></span>')+actions+ic('menu','ellipsis','导航','','landMenu')
+ header.innerHTML=(title?ic('back','arrow-left','返回')+'<h1 class="grow clamp">'+h(title)+'</h1>':'<div class="brand"><img alt="" src="logo-'+S.skin+'.svg">VocaSail</div><span class="push"></span>')+actions+ic('menu','ellipsis','导航','','landMenu')
  moduleTabs()
  header.insertAdjacentHTML('afterbegin','<button type="button" id="sidebarToggle" class="icon" data-a="sidebar" aria-controls="modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="M9 4v16"/><path class="arrow" d="m16.5 9-3 3 3 3"/></svg></button>')
  syncSidebar()
@@ -723,7 +723,7 @@ function captionProgress(data){
 function settings(){
  const toggleList={wordMini:'悬停显示单词小卡与收藏',graph:'单词知识图谱',examples:'词卡例句',press:'长按查词',pickText:'应用内划词翻译',speakers:'多人翻译 · 显示说话人',expire:'悬浮字幕句末自动隐藏',pos:'按词性着色',ipa:'显示音标',gloss:'逐词释义',autoRead:'点词和显示答案时朗读',autoNext:'答对后 2 秒换题',us:'优先使用美式发音',private:'无痕浏览'}
  if(native)delete toggleList.wordMini;else delete toggleList.expire
- main.innerHTML='<div class="stack">'+section('皮肤')+'<div class="panel row between">'+entries(skins).map(([k,l])=>'<button class="skinButton '+(S.skin===k?'soft':'')+'"'+act('skin',k)+'><img class="skin" src="logo-'+k+'.svg">'+l+'</button>').join('')+'</div><div class="panel stack">'+entries(toggleList).map(([k,l])=>'<label class="row between">'+l+'<input class="toggle" type="checkbox" data-pref="'+k+'" '+(S[k]?'checked':'')+'></label>').join('')+'<div class="row between">句末停留时间'+select('hold',Object.fromEntries(Array.from({length:16},(_,i)=>[i,i+' 秒'])),S.hold,'句末停留时间')+'</div><div class="row between">每日单词目标'+select('goal',{5:'5 词',10:'10 词',20:'20 词',30:'30 词',50:'50 词',100:'100 词'},S.goal,'目标')+'</div></div>'+(native?btn('selectionHelp','在其他应用划词翻译','','soft','languages'):'')+btn('go','管理历史','history','soft','history')+'<p class="dim">学习记录保存在本机。无痕浏览会暂停新增历史和视频进度，练习草稿、收藏和每日计数仍保留。</p><p class="dim">LingFlow · 离线版 1.3.1　离线内容来自 LingFlow 课程、ECDICT、IPA Dictionary、Unicode CLDR 及 Lucide。</p></div>'
+ main.innerHTML='<div class="stack">'+section('皮肤')+'<div class="panel row between">'+entries(skins).map(([k,l])=>'<button class="skinButton '+(S.skin===k?'soft':'')+'"'+act('skin',k)+'><img class="skin" src="logo-'+k+'.svg">'+l+'</button>').join('')+'</div><div class="panel stack">'+entries(toggleList).map(([k,l])=>'<label class="row between">'+l+'<input class="toggle" type="checkbox" data-pref="'+k+'" '+(S[k]?'checked':'')+'></label>').join('')+'<div class="row between">句末停留时间'+select('hold',Object.fromEntries(Array.from({length:16},(_,i)=>[i,i+' 秒'])),S.hold,'句末停留时间')+'</div><div class="row between">每日单词目标'+select('goal',{5:'5 词',10:'10 词',20:'20 词',30:'30 词',50:'50 词',100:'100 词'},S.goal,'目标')+'</div></div>'+(native?btn('selectionHelp','在其他应用划词翻译','','soft','languages'):'')+btn('go','管理历史','history','soft','history')+'<p class="dim">学习记录保存在本机。无痕浏览会暂停新增历史和视频进度，练习草稿、收藏和每日计数仍保留。</p><p class="dim">VocaSail 词帆 · 离线版 1.3.2　离线内容来自 VocaSail 课程、ECDICT、IPA Dictionary、Unicode CLDR 及 Lucide。</p></div>'
  all('[data-pref]').forEach(el=>el.onchange=()=>{S[el.dataset.pref]=el.checked;save();document.body.classList.toggle('noColor',!S.pos);native?.wordColors(S.pos);native?.cardOptions?.(S.graph,S.examples,S.press);native?.videoHold?.(S.expire?S.hold:-1)})
 
  if(!native)$('#hold').parentElement.hidden=true
@@ -734,7 +734,7 @@ function safeTitle(s){try{return decodeURIComponent(s)}catch{return s}}
 function handle(a,v,el){
  switch(a){
  case 'captions':captions();break
- case 'selectionHelp':sheet('划词翻译','<p>在应用中选中文字，点「划词翻译」。在浏览器、阅读器等应用长按选中文字，点「⋮」再选「LingFlow 划词翻译」或「翻译」。也可以通过「分享」将文字发给 LingFlow。只读取你选中的文字，不在后台监控剪贴板。</p>');break
+ case 'selectionHelp':sheet('划词翻译','<p>在应用中选中文字，点「划词翻译」。在浏览器、阅读器等应用长按选中文字，点「⋮」再选「VocaSail 划词翻译」或「翻译」。也可以通过「分享」将文字发给 VocaSail。只读取你选中的文字，不在后台监控剪贴板。</p>');break
  case 'startCaptions':native?.startCaptions(!!S.bilingual,S.expire?S.hold:-1,S.speakers);break
  case 'stopCaptions':native?.stopCaptions();closeSheet();break
  case 'menu':return sheet('导航',menuItems(true))

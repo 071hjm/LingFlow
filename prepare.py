@@ -8,7 +8,7 @@ def verify(p,digest):
         if hashlib.file_digest(f,'sha256').hexdigest()!=digest:
             raise ValueError(f'Incorrect file: {p.name}')
 def main(apk):
-    verify(apk,'58536b848cc3366a025561201ddc08beca5f8d641297c0c8be78787b488cf0d0')
+    verify(apk,'6182890b14cc6440d55b8585588c4c9a89606c34475c36730a1cc5d932fe23a0')
     root.mkdir(exist_ok=True)
     with ZipFile(apk) as z:
         for name in z.namelist():
