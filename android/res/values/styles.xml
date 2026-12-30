@@ -1,0 +1,5 @@
+<resources><style name="Mobile" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:colorAccent">#60efee</item>
+<item name="android:windowBackground">#071628</item><item name="android:navigationBarColor">#071628</item><item name="android:statusBarColor">#071628</item>
+<item name="android:windowNoTitle">true</item>
+</style></resources>
