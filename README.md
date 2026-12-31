@@ -2,13 +2,15 @@
 
 看视频时，点一句字幕重听，指向一个词查意思，再把这句话放进练习里。词帆支持 Windows 电脑、安卓手机和平板，供个人学习使用。
 
-**[下载 Windows 6.7 完整版](https://github.com/071hjm/VocaSail/releases/download/v6.7/VocaSail-6.7-Windows-x64.zip)**　·　**[下载 Android 1.6 完整版](https://github.com/071hjm/VocaSail/releases/download/v6.7/VocaSail-Android-1.6.apk)**　·　[发布页与校验值](https://github.com/071hjm/VocaSail/releases/latest)
+**[下载 Windows 6.8 完整版](https://github.com/071hjm/VocaSail/releases/download/v6.8/VocaSail-6.8-Windows-x64.zip)**　·　**[下载 Android 1.6 完整版](https://github.com/071hjm/VocaSail/releases/download/v6.8/VocaSail-Android-1.6.apk)**　·　[发布页与校验值](https://github.com/071hjm/VocaSail/releases/latest)
 
 ![视频精学中指向 sweet，边听边查词](docs/images/pc-hover2.png)
 
 [安装](#安装) · [视频精学](#视频精学) · [跨应用实时字幕](#跨应用实时字幕) · [划词翻译](#划词翻译) · [单词和练习](#单词和练习) · [常见问题](#常见问题) · [隐私说明](PRIVACY.md)
 
 ## 安装
+
+**Windows 6.8** 修复海面皮肤任务栏图标空白的问题。请先退出旧版，完整解压后从新目录运行 VocaSail.exe。若旧的固定图标仍指向已删除的文件，请取消固定，再将新版固定到任务栏。安卓 1.6 无需重复安装。
 
 | 设备 | 安装步骤 |
 | --- | --- |
